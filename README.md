@@ -23,3 +23,13 @@ After install for first time, you need to run `:PlugInstall`. The default `leade
 - Clear highlighted selections: <Ctrl-c><Ctrl-c>
 - Open the current file in NerdTREE: <leader>r
 - Close all the buffers, except the active one: <leader>ca
+
+#### Vim python-autocomplete
+
+- Completion <C-Space>
+- Goto assignments <leader>g (typical goto function)
+- Goto definitions <leader>d (follow identifier as far as possible, includes imports and statements)
+- Show Documentation/Pydoc K (shows a popup with assignments)
+- Renaming <leader>r
+- Usages <leader>n (shows all the usages of a name)
+- Open module, e.g. :Pyimport os (opens the os module)
